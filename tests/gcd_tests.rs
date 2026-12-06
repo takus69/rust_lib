@@ -11,5 +11,5 @@ fn test_basic_cases() {
 fn test_zero_cases() {
     assert_eq!(gcd(0, 5), 5);
     assert_eq!(gcd(5, 0), 5);
-    assert_eq!(gcd(0, 0), 0); // 定義によるけど、ここは0にしてるよ
+    assert_eq!(gcd(0, 0), 0);
 }
