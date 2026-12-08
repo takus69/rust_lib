@@ -11,7 +11,9 @@
 
 | アルゴリズム | 概要 | 時間計算量 | 空間計算量 |
 |---|---|---|---|
-| [gcd](src/gcd.rs) | 最大公約数（ユークリッドの互除法） | O(log min(a, b)) | O(log min(a, b)) |
+| [gcd](src/math.rs) | 最大公約数（ユークリッドの互除法） | O(log min(a, b)) | O(log min(a, b)) |
+| [pow](src/math.rs) | 累乗（繰り返し二乗法） | O(log n) | O(1) |
+| [mod_pow](src/math.rs) | 累乗の剰余（繰り返し二乗法） | O(log n) | O(1) |
 
 ## テスト実行
 
